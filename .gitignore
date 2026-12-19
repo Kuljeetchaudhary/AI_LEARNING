@@ -19,3 +19,8 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+/Resume_ai_chatbot
+GROP.txt
+
+vector_database.txt
