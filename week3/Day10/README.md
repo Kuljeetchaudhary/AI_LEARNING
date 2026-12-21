@@ -83,11 +83,11 @@ Embeddings are normalized to support cosine similarity search.
 
 Store each document as a record containing:
 
-| Field | Description |
-|---|---|
+| Field       | Description                |
+| ----------- | -------------------------- |
 | primary_key | Unique document identifier |
-| vector | 384-dimensional embedding |
-| text | Original paragraph |
+| vector      | 384-dimensional embedding  |
+| text        | Original paragraph         |
 
 The collection is named `disease_knowledge`.
 
