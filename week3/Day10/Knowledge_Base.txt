@@ -1,0 +1,164 @@
+COMMON DISEASES — EDUCATIONAL KNOWLEDGE BASE
+Purpose
+-------
+This file contains short, general educational descriptions of common health
+conditions. It is intended for experimenting with text chunking, embeddings,
+vector databases, and retrieval-augmented generation (RAG). It is not a
+diagnostic guide and should not replace advice from a qualified healthcare
+professional.
+
+1. COMMON COLD
+--------------
+The common cold is a viral infection that affects the upper respiratory
+tract, especially the nose and throat. Common symptoms include a runny or
+stuffy nose, sneezing, sore throat, cough, and sometimes a mild fever.
+Symptoms often improve within about a week, although a cough may last longer.
+Rest, fluids, and symptom relief may help. Antibiotics do not treat viruses
+and are not useful for an uncomplicated common cold.
+
+2. INFLUENZA (FLU)
+------------------
+Influenza is a contagious respiratory illness caused by influenza viruses.
+It can cause fever, chills, muscle aches, headache, tiredness, cough, and
+sore throat. Flu symptoms often begin more suddenly than common-cold
+symptoms. Some people, including young children and people with certain
+medical conditions, have a higher risk of complications. Seasonal
+vaccination helps reduce the risk of influenza and its complications.
+
+3. ASTHMA
+---------
+Asthma is a long-term condition in which the airways become inflamed and
+sensitive. The airways may narrow temporarily, causing wheezing, coughing,
+chest tightness, or shortness of breath. Symptoms can vary over time and may
+be triggered by allergens, exercise, respiratory infections, smoke, or cold
+air. A clinician can help create an asthma action plan and choose suitable
+medication. Severe or rapidly worsening breathing difficulty needs urgent
+medical attention.
+
+4. TYPE 2 DIABETES
+------------------
+Type 2 diabetes is a condition in which the body does not use insulin
+effectively and blood glucose levels become too high. Possible symptoms
+include increased thirst, frequent urination, tiredness, and blurred vision,
+although some people have no obvious symptoms. Risk is influenced by a
+combination of factors, including family history, age, and lifestyle.
+Diagnosis requires appropriate blood tests. Management may include food
+choices, physical activity, monitoring, and medicines prescribed by a
+healthcare professional.
+
+5. HYPERTENSION (HIGH BLOOD PRESSURE)
+-------------------------------------
+Hypertension means that blood pressure is persistently higher than the
+recommended range. It often causes no noticeable symptoms, which is why
+regular measurement is important. Over time, untreated high blood pressure
+can increase the risk of heart disease, stroke, and kidney problems.
+Diagnosis is based on repeated, properly taken measurements rather than a
+single reading in most situations. Management may include lifestyle changes
+and prescribed medication.
+
+6. MIGRAINE
+-----------
+Migraine is a neurological condition that can cause recurring headaches,
+often with moderate or severe throbbing pain. Some people also experience
+nausea, sensitivity to light or sound, or visual disturbances called aura.
+Attacks can last for hours or sometimes days. Triggers differ between
+individuals and may include changes in sleep, stress, skipped meals, or
+certain environmental factors. A healthcare professional can help distinguish
+migraine from other causes of headache and discuss treatment options.
+
+7. GASTROENTERITIS
+------------------
+Gastroenteritis is inflammation of the stomach and intestines, commonly due
+to a virus, bacteria, or contaminated food or water. Symptoms can include
+diarrhoea, vomiting, stomach cramps, and sometimes fever. Replacing lost
+fluids is important. Medical advice is especially important when symptoms
+are severe, dehydration is suspected, blood appears in stool, or a person
+cannot keep fluids down.
+
+8. GASTROESOPHAGEAL REFLUX DISEASE (GERD)
+-----------------------------------------
+GERD occurs when stomach contents repeatedly flow back into the oesophagus.
+It may cause heartburn, a sour taste, regurgitation, or discomfort after
+meals or when lying down. Occasional reflux is common, but frequent or
+persistent symptoms may need medical assessment. Management can include
+identifying personal food or habit triggers, avoiding meals close to
+bedtime, and using medication when recommended by a clinician. Chest pain
+should not automatically be assumed to be reflux.
+
+9. IRON-DEFICIENCY ANAEMIA
+--------------------------
+Iron-deficiency anaemia occurs when the body does not have enough iron to
+make adequate haemoglobin, the protein in red blood cells that carries
+oxygen. Symptoms may include tiredness, weakness, dizziness, headaches, or
+shortness of breath during activity. Causes can include low iron intake,
+reduced absorption, or blood loss. Diagnosis usually involves blood tests.
+Iron supplements should be taken when advised by a healthcare professional,
+because the cause of anaemia also needs to be understood.
+
+10. URINARY TRACT INFECTION (UTI)
+---------------------------------
+A urinary tract infection is an infection affecting part of the urinary
+system, commonly the bladder. Symptoms may include pain or burning during
+urination, frequent urges to urinate, and lower abdominal discomfort.
+Fever, back or side pain, vomiting, or feeling very unwell can indicate a
+more serious infection and require prompt medical assessment. A clinician
+may use a urine test and decide whether antibiotics are needed.
+
+11. ALLERGIC RHINITIS
+---------------------
+Allergic rhinitis is an allergic reaction affecting the nose. Common
+symptoms include sneezing, an itchy nose, a runny or blocked nose, and itchy
+or watery eyes. Pollen, dust mites, mould, and animal dander are possible
+triggers. Reducing exposure to known triggers and using treatments
+recommended by a healthcare professional may help control symptoms.
+Allergic rhinitis is not the same as a contagious cold.
+
+12. ECZEMA (ATOPIC DERMATITIS)
+------------------------------
+Eczema is a long-term inflammatory skin condition that can cause dry,
+itchy, irritated, or inflamed skin. Symptoms may come and go. Irritants,
+allergens, heat, and dry conditions can worsen symptoms for some people.
+Gentle skin care and regular moisturising may help protect the skin
+barrier. A clinician can recommend suitable treatments, especially when
+the skin is painful, infected, or not improving.
+
+13. PNEUMONIA
+-------------
+Pneumonia is an infection that inflames the air sacs in one or both lungs.
+It may be caused by bacteria, viruses, or other microorganisms. Symptoms
+can include cough, fever, chills, chest discomfort, and difficulty
+breathing. Severity varies, and some people need hospital care. Breathing
+difficulty, confusion, blue or grey lips, or rapidly worsening symptoms
+require urgent medical attention.
+
+14. CHICKENPOX
+--------------
+Chickenpox is a contagious illness caused by the varicella-zoster virus.
+It commonly causes an itchy rash that develops into fluid-filled blisters,
+along with possible fever and tiredness. Vaccination helps prevent
+chickenpox and reduces the risk of severe illness. People with suspected
+chickenpox should avoid exposing others, particularly people at higher risk
+of complications, and seek medical guidance about care and isolation.
+
+15. CONJUNCTIVITIS (PINK EYE)
+-----------------------------
+Conjunctivitis is inflammation of the thin membrane covering the white of
+the eye and the inside of the eyelids. It can be caused by viruses,
+bacteria, allergies, or irritants. Symptoms may include redness, watering,
+itching, or discharge. The cause affects which treatment, if any, is
+appropriate. Eye pain, sensitivity to light, or changes in vision should
+be assessed promptly by a healthcare professional.
+
+GENERAL HEALTH AND SAFETY NOTES
+-------------------------------
+- Similar symptoms can have different causes. A symptom description alone
+  cannot establish a diagnosis.
+- Seek urgent local medical help for severe breathing difficulty, severe
+  chest pain, fainting, new confusion, or other rapidly worsening symptoms.
+- Do not start, stop, or share prescription medicines based only on
+  information retrieved from this file.
+- A healthcare professional can interpret symptoms, medical history, and
+  examination or test results together.
+
+END OF KNOWLEDGE BASE
+
