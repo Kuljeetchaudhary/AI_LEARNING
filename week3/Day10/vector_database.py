@@ -88,6 +88,10 @@ ids, vectors, payloads = prepare_data(
     embedding_paragraphs
 )
 
+print(vectors)
+print(ids)
+print(payloads)
+
 print("Total IDs:", len(ids))
 print("Total Vectors:", len(vectors))
 print("Total Payloads:", len(payloads))

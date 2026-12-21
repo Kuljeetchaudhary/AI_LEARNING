@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "text": "Air India flight AI101 operates from Delhi to Mumbai. The flight offers economy and business class seating.",
+        "is_available": true,
+        "is_active": true,
+        "type": "domestic"
+    },
+    {
+        "id": 2,
+        "text": "IndiGo flight 6E204 operates from Mumbai to Bengaluru with daily scheduled departures.",
+        "is_available": true,
+        "is_active": true,
+        "type": "domestic"
+    },
+    {
+        "id": 3,
+        "text": "Air India flight AI302 connects Delhi to London with international passenger services.",
+        "is_available": true,
+        "is_active": true,
+        "type": "international"
+    },
+    {
+        "id": 4,
+        "text": "Emirates flight EK512 operates between Delhi and Dubai with connecting international services.",
+        "is_available": false,
+        "is_active": true,
+        "type": "international"
+    },
+    {
+        "id": 5,
+        "text": "IndiGo flight 6E701 connects Hyderabad to Chennai and provides domestic air travel.",
+        "is_available": true,
+        "is_active": true,
+        "type": "domestic"
+    },
+    {
+        "id": 6,
+        "text": "Air India flight AI202 operates from Mumbai to Singapore with international passenger services.",
+        "is_available": true,
+        "is_active": false,
+        "type": "international"
+    },
+    {
+        "id": 7,
+        "text": "SpiceJet flight SG815 operates from Delhi to Jaipur with scheduled domestic services.",
+        "is_available": false,
+        "is_active": true,
+        "type": "domestic"
+    },
+    {
+        "id": 8,
+        "text": "Qatar Airways flight QR579 connects Delhi to Doha with international passenger services.",
+        "is_available": true,
+        "is_active": true,
+        "type": "international"
+    },
+    {
+        "id": 9,
+        "text": "IndiGo flight 6E330 operates from Kolkata to Guwahati with domestic passenger services.",
+        "is_available": true,
+        "is_active": false,
+        "type": "domestic"
+    },
+    {
+        "id": 10,
+        "text": "British Airways flight BA142 operates from Delhi to London with international services.",
+        "is_available": false,
+        "is_active": true,
+        "type": "international"
+    },
+    {
+        "id": 11,
+        "text": "Air India flight AI405 connects Bengaluru to Delhi with daily domestic operations.",
+        "is_available": true,
+        "is_active": true,
+        "type": "domestic"
+    },
+    {
+        "id": 12,
+        "text": "Singapore Airlines flight SQ401 operates from Mumbai to Singapore with international services.",
+        "is_available": true,
+        "is_active": true,
+        "type": "international"
+    },
+    {
+        "id": 13,
+        "text": "SpiceJet flight SG420 operates from Ahmedabad to Delhi with domestic passenger services.",
+        "is_available": false,
+        "is_active": false,
+        "type": "domestic"
+    },
+    {
+        "id": 14,
+        "text": "Emirates flight EK515 connects Mumbai to Dubai with international passenger services.",
+        "is_available": true,
+        "is_active": true,
+        "type": "international"
+    },
+    {
+        "id": 15,
+        "text": "IndiGo flight 6E550 operates from Pune to Goa with domestic passenger services.",
+        "is_available": true,
+        "is_active": false,
+        "type": "domestic"
+    },
+    {
+        "id": 16,
+        "text": "Lufthansa flight LH761 operates from Delhi to Frankfurt with international passenger services.",
+        "is_available": false,
+        "is_active": true,
+        "type": "international"
+    },
+    {
+        "id": 17,
+        "text": "Air India flight AI610 connects Chennai to Mumbai with domestic air travel services.",
+        "is_available": true,
+        "is_active": true,
+        "type": "domestic"
+    },
+    {
+        "id": 18,
+        "text": "Qatar Airways flight QR571 operates from Mumbai to Doha with international passenger services.",
+        "is_available": true,
+        "is_active": false,
+        "type": "international"
+    },
+    {
+        "id": 19,
+        "text": "IndiGo flight 6E910 connects Delhi to Lucknow with domestic passenger services.",
+        "is_available": false,
+        "is_active": true,
+        "type": "domestic"
+    },
+    {
+        "id": 20,
+        "text": "Air India flight AI120 operates from Delhi to New York with international passenger services.",
+        "is_available": true,
+        "is_active": true,
+        "type": "international"
+    }
+]
