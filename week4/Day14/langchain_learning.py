@@ -72,5 +72,7 @@ if __name__ == "__main__":
     print("FINAL RESULT IS:",result)
      
     
+print(__name__)
+    
 
     
